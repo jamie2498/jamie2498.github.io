@@ -125,7 +125,7 @@ a:hover {color: #f7a98a;}
 	margin-bottom: 30px;
 	margin-left: 10px;
 	display: flex;
-    justify-content: top;           
+    justify-content: center;           
   	align-items: top;
 	gap: 35px;
 	overflow: hidden;  
@@ -134,7 +134,7 @@ a:hover {color: #f7a98a;}
 	max-height: 370px;
 	width: 370px;
 	object-fit: cover;
-	object-position: bottom;
+	object-position: top;
 }
 @media (max-width: 768px) {
 	.picture-bodytext {
