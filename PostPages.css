@@ -134,7 +134,7 @@ a:hover {color: #f7a98a;}
 	max-height: 370px;
 	width: 370px;
 	object-fit: cover;
-	object-position: top 80%;
+	object-position: top 75%;
 }
 @media (max-width: 768px) {
 	.picture-bodytext {
